@@ -21,3 +21,8 @@ Os arquivos mantêm o nome com que foram gerados. Cada release traz um `SHA256SU
 | `background-remover-v0.1.0` | background-remover 0.1.0 (arquivos `removedor-de-fundo-*`) | Removedor de fundo |
 | `models-helper-v0.3.0` | models-helper 0.3.0 | Local Models e Local Transcription |
 | `arteficial-engine-v0.1.2` | arteficial-engine 0.1.2 (arquivos `arteficial-motor-*`) | Arteficial |
+| `wa-control-v0.9.0` | wa-control 0.9.0 | WA Control |
+
+## Ao criar uma release
+
+Crie sempre com `--latest=false`. Este repositório guarda vários programas, e o selo "Latest" do GitHub apontaria um programa qualquer. Os manifestos apontam sempre a etiqueta exata, nunca `latest`.
